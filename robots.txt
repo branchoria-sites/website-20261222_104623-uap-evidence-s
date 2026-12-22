@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://branchoria-sites.github.io/website-20261222_104623-uap-evidence-s/sitemap.xml

@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "freecode-20261222-s1-uap-evidence-standards",
+    "identity_source": "legacy_job_id",
+    "network": "unassigned",
+    "title": "UAP Evidence Standards",
+    "canonical_url": "https://branchoria-sites.github.io",
+    "description": "Practical guides on UAP Evidence Standards, organized for fast browsing and comparison.",
+    "primary_focus_id": "",
+    "focus_ids": [],
+    "primary_topic_ids": [],
+    "primary_subject_ids": []
+  },
+  "release_id": "release-f53491b869e0224d8d5b",
+  "previous_release_id": "release-f53491b869e0224d8d5b",
+  "generated_at": "2026-12-22T10:51:03Z",
+  "entity_entrypoints": [],
+  "pages": [
+    {
+      "id": "freecode-20261222-s1-uap-evidence-standards:page:b70e2d0f0e1314b19466a394",
+      "logical_id": "uap-evidence-standards-69fe96",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/what-actually-counts-as-evidence/",
+      "title": "What Actually Counts as Evidence in a UAP Report?",
+      "summary": "Unidentified anomalous phenomena (UAP) evidence standards are the rules for deciding how much weight a report deserves. They are not a single test for “alien or not”: they are a structured way of asking what was observed, by what instrument, under what conditions, with what provenance, and whether independent analysts can reproduce the conclusion.",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "uap-evidence-standards"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:2cb72da168a4abca3c2a6b2b3bbf3b040e03545d24edc78825a8339ea9a8f1af",
+      "reconciliation_fingerprint": "sha256:7f254054e83125c4b0c96357864328919680f30357deff5df997b6db8f48424b",
+      "updated_at": "2026-12-22T10:16:26Z",
+      "aliases": [
+        "https://uap-evidence-standards.branchoria.com/what-actually-counts-as-evidence/"
+      ]
+    },
+    {
+      "id": "freecode-20261222-s1-uap-evidence-standards:page:caf6bb356e62a616cd205c46",
+      "logical_id": "uap-evidence-standards-69fe96:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "https://branchoria-sites.github.io/uap-evidence-standards/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of UAP Evidence Standards, covering Landmark Cases and Sensor Data.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "freecode-20261222-s1-uap-evidence-standards:page:b70e2d0f0e1314b19466a394"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:88c20a502a445123d7039132ce8bec7bc00dfe2477be238d79eb69d603485f4c",
+      "reconciliation_fingerprint": "sha256:e10d6ae07a259e345028e207d5087c95b47ffb8c9286f99cc53984df6fd27cc3",
+      "updated_at": "2026-12-22",
+      "aliases": [
+        "https://uap-evidence-standards.branchoria.com/uap-evidence-standards/contents/"
+      ]
+    },
+    {
+      "id": "freecode-20261222-s1-uap-evidence-standards:page:4f53f2d56529586ae9b7961d",
+      "logical_id": "uap-evidence-standards-69fe96-nimitz-gimbal-gofast-evidence-99fc9e",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/landmark-cases/",
+      "title": "Landmark Cases",
+      "summary": "Official confirmation of a UAP video or case record does not by itself identify the object or establish an extraordinary origin.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "freecode-20261222-s1-uap-evidence-standards:page:b70e2d0f0e1314b19466a394"
+      },
+      "tags": [
+        "uap-evidence-standards",
+        "landmark-cases"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:63290e442b1c92f13f70643002b43a8f7a3c81384e83e34b875c68045150a7b6",
+      "reconciliation_fingerprint": "sha256:25c50e768c76a95135734f9850a5bca7d34085e41c6b636febcf626d65e3ea5c",
+      "updated_at": "2026-12-22T10:16:30Z",
+      "aliases": [
+        "https://uap-evidence-standards.branchoria.com/landmark-cases/"
+      ]
+    },
+    {
+      "id": "freecode-20261222-s1-uap-evidence-standards:page:fb8b2019f0909d773d40cd22",
+      "logical_id": "uap-evidence-standards-69fe96-uap-sensor-data-chain-of-custody-c882c9",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/when-does-uap-sensor-data-actually-count/",
+      "title": "Sensor Data",
+      "summary": "A sharp video is not proof by itself; calibration, metadata and documented custody determine how much weight a UAP sensor record can bear.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "freecode-20261222-s1-uap-evidence-standards:page:b70e2d0f0e1314b19466a394"
+      },
+      "tags": [
+        "uap-evidence-standards",
+        "sensor-data"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:2ccfdef4f28e3106e8af3f5c93c5755ac6cd1b0704190ec2c58ce790f79fd574",
+      "reconciliation_fingerprint": "sha256:ac930aa70ecae7e1ace1b66852ff2e1d593a38ecb76a4931e86b5b9d6bab082e",
+      "updated_at": "2026-12-22T10:16:35Z",
+      "aliases": [
+        "https://uap-evidence-standards.branchoria.com/when-does-uap-sensor-data-actually-count/"
+      ]
+    }
+  ]
+}

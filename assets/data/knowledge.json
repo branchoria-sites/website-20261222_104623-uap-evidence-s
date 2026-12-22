@@ -1,0 +1,510 @@
+{
+ "schema": "phoenix-knowledge/1",
+ "page_count": 3,
+ "source_count": 0,
+ "pages": [
+  {
+   "url": "/what-actually-counts-as-evidence/",
+   "title": "What Actually Counts as Evidence in a UAP Report?",
+   "description": "Unidentified anomalous phenomena (UAP) evidence standards are the rules for deciding how much weight a report deserves.",
+   "word_count": 1389,
+   "section_count": 6,
+   "sections": [
+    {
+     "level": 2,
+     "text": "What a UAP claim must actually establish"
+    },
+    {
+     "level": 2,
+     "text": "Sensors, provenance and the chain of custody"
+    },
+    {
+     "level": 2,
+     "text": "[Landmark cases]({{ 'landmark-cases/' | relative_url }}) and official inquiries: what the record supports"
+    },
+    {
+     "level": 2,
+     "text": "Civilian databases, FOIA and archival records"
+    },
+    {
+     "level": 2,
+     "text": "Reading an unresolved case without overclaiming"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 53,
+    "speculation": 5,
+    "disputed": 1,
+    "reported_fact": 2
+   }
+  },
+  {
+   "url": "/landmark-cases/",
+   "title": "Nimitz, Gimbal and Go Fast: What Do Official Records Prove?",
+   "description": "Official confirmation of a UAP video or case record does not by itself identify the object or establish an extraordinary origin.",
+   "word_count": 1784,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "What the 2020 release actually certified, and what it left open"
+    },
+    {
+     "level": 2,
+     "text": "The Nimitz encounter: strong testimony, but a different video"
+    },
+    {
+     "level": 2,
+     "text": "Gimbal and GoFast: authentic, and still unmeasured"
+    },
+    {
+     "level": 2,
+     "text": "What AARO, NASA and later inquiries changed"
+    },
+    {
+     "level": 2,
+     "text": "Reading the three cases as one evidence test"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 47,
+    "reported_fact": 13,
+    "inference": 10,
+    "disputed": 1,
+    "speculation": 2
+   }
+  },
+  {
+   "url": "/when-does-uap-sensor-data-actually-count/",
+   "title": "When Does UAP Sensor Data Actually Count as Evidence?",
+   "description": "A sharp video is not proof by itself; calibration, metadata and documented custody determine how much weight a UAP sensor record can bear.",
+   "word_count": 2430,
+   "section_count": 11,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Why calibration changes what a sensor shows"
+    },
+    {
+     "level": 3,
+     "text": "Infrared: brightness is not temperature"
+    },
+    {
+     "level": 3,
+     "text": "Radar: a track is not a target"
+    },
+    {
+     "level": 3,
+     "text": "Range is the variable that decides everything"
+    },
+    {
+     "level": 2,
+     "text": "Metadata: the part of the file that does the heavy lifting"
+    },
+    {
+     "level": 2,
+     "text": "Chain of custody: from sensor to analyst without a gap"
+    },
+    {
+     "level": 2,
+     "text": "Red flags in cropped or leaked footage"
+    },
+    {
+     "level": 2,
+     "text": "How the landmark cases hold up under this test"
+    },
+    {
+     "level": 2,
+     "text": "What would move a case up the ladder"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 72,
+    "reported_fact": 12,
+    "inference": 10,
+    "speculation": 5,
+    "disputed": 1
+   }
+  }
+ ],
+ "sources": [],
+ "claims": [
+  {
+   "page": "/what-actually-counts-as-evidence/",
+   "text": "Recent methodological work proposes assessment matrices for exactly this purpose: specifying criteria for evidence quality, provenance and alternative explanations rather than relying on intuition .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-actually-counts-as-evidence/",
+   "text": "Base rates also matter: balloons, drones, aircraft, satellites, birds, glare, parallax and sensor artefacts are common, so a strange-looking observation is not anomalous until common causes have been excluded .",
+   "modality": "statement",
+   "markers": [
+    8,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-actually-counts-as-evidence/",
+   "text": "| Case or inquiry | What is publicly established | Main evidential limit | |---|---|---| | 2004 Nimitz/Tic Tac encounter | US Navy witnesses and an infrared video; often treated as a serious unresolved military case | Original radar tracks and full sensor logs are not public; no physical sample; identification remains disputed | | --- | --- | --- | | 2015 Gimbal and GoFast videos | The US Navy confirmed the videos as authentic | Authenticity is not identification; range and sensor geometry are missing, and GoFast has been analysed as consistent with parallax | | --- | --- | --- | | Aguadilla and O’Hare | Frequently cited in public debate; public material is largely an infrared video plus witness accounts, or witness reports and media coverage | Little or no released multi-sensor dataset; reconstruction and memory are contested | | AARO historical reports | Official US reviews have found no public evidence of extraterrestrial technology and note that many cases resolve to prosaic objects | Classification, missing records and incomplete reporting limit what can be checked | | NASA 2023 independent study | An official review that emphasised better data standards and reporting | Not a case investigation; it did not supply a calibrated case dataset | | US Navy UAP Task Force record | Moved reports into official channels and produced public case summaries and videos | Case summaries and redacted assessments are not calibrated raw data | | French and Japanese official efforts | France’s GEIPAN and Japanese official reporting show state-backed collection of reports | Collection improves reporting; it does not upgrade the underlying data in an individual case |",
+   "modality": "disputed",
+   "markers": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-actually-counts-as-evidence/",
+   "text": "Publicly, the claims remain uncorroborated .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-actually-counts-as-evidence/",
+   "text": "Without the original radar data, full sensor logs and independent reconstruction, the case remains unresolved rather than proven exotic .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-actually-counts-as-evidence/",
+   "text": "The Gimbal and GoFast videos show a different limitation: official confirmation that a video is authentic does not tell us what the object is or how far away it is .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-actually-counts-as-evidence/",
+   "text": "Reports are self-selected, detail varies, duplicates and hoaxes occur, and missing denominators make rates hard to interpret .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-actually-counts-as-evidence/",
+   "text": "The existence of a document does not make its content true or its interpretation settled .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-actually-counts-as-evidence/",
+   "text": "Historical archives such as Project Blue Book show long-running official investigation, but they also reflect institutional priorities and incomplete record-keeping .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-actually-counts-as-evidence/",
+   "text": "Speculation can suggest hypotheses; it is not evidence .",
+   "modality": "speculation",
+   "markers": [
+    6,
+    7,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-actually-counts-as-evidence/",
+   "text": "That is why official reporting can legitimately say a report is a hazard or an intelligence concern while also saying its identity is unknown .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-actually-counts-as-evidence/",
+   "text": "The evidence standard should keep those possibilities open until the data decide .",
+   "modality": "statement",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/landmark-cases/",
+   "text": "What the US Department of Defense confirmed on 27 April 2020 was that the footage was genuine, was recorded by Navy personnel, and that the phenomena in it remained characterised as \"unidentified\" .",
+   "modality": "reported_fact",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/landmark-cases/",
+   "text": "That gap between authentication and identification is the central lesson of the Nimitz, Gimbal and GoFast cases, and it matters because these clips shape both public belief and official caution about unidentified anomalous phenomena (UAP) more than any other evidence in the open record .",
+   "modality": "inference",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/landmark-cases/",
+   "text": "The US Navy acknowledged the videos as its own in 2019, and the Pentagon then released all three formally the following year, stating that it did so to clarify whether the footage was real and whether there was \"more to the videos\" .",
+   "modality": "reported_fact",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/landmark-cases/",
+   "text": "No radar data, no ATFLIR metadata export, no platform telemetry and no calibration records accompanied the release .",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/landmark-cases/",
+   "text": "Fravor described a white, oblong object about 40 feet long, with no wings, rotors or visible exhaust, hovering above a disturbed patch of water, which then ascended rapidly as he descended toward it and subsequently appeared at the aircraft's rendezvous point roughly 60 miles away .",
+   "modality": "inference",
+   "markers": [
+    3,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/landmark-cases/",
+   "text": "It was taken later the same day by a different F/A-18, flown by Chad Underwood, using an ATFLIR pod — an advanced targeting and infrared sensor — and it does not show the manoeuvre Fravor described .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/landmark-cases/",
+   "text": "Accounts from participants have suggested the relevant recordings were not preserved or were overwritten, which, if accurate, is a chain-of-custody failure rather than a cover-up, and it is precisely what keeps the case permanently unresolved .",
+   "modality": "statement",
+   "markers": [
+    3,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/landmark-cases/",
+   "text": "Without attitude and gimbal telemetry, the rotation cannot be attributed to the target .",
+   "modality": "statement",
+   "markers": [
+    1,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/landmark-cases/",
+   "text": "The object's likely true speed is consistent with something drifting with the wind at altitude .",
+   "modality": "inference",
+   "markers": [
+    1,
+    2,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/landmark-cases/",
+   "text": "Its February 2024 historical review found no evidence that any US programme had recovered extraterrestrial technology .",
+   "modality": "reported_fact",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/landmark-cases/",
+   "text": "NASA's 2023 independent study reached a compatible conclusion from the science side: it was not a case investigation, and its central recommendation was better calibrated, standardised, archived data with proper metadata and multiple sensors .",
+   "modality": "statement",
+   "markers": [
+    3,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/landmark-cases/",
+   "text": "Where the gap between record and conclusion is widest, narrative fills it: book-length treatments linking the Tic Tac footage to reverse-engineered alien technology illustrate how far speculation can travel on an evidential base that stops at \"authenticated but unidentified\" .",
+   "modality": "speculation",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/landmark-cases/",
+   "text": "That is compatible with sensor limitations, rare conventional objects or genuinely unusual phenomena, and it does not discriminate between them .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/landmark-cases/",
+   "text": "Until a package like that exists in public, the correct summary of Nimitz, Gimbal and GoFast is the one the Pentagon itself gave in 2020: the recordings are real, and the objects remain unidentified .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-does-uap-sensor-data-actually-count/",
+   "text": "The methodological literature has converged on the same diagnosis from several directions: the field lacks standardised, calibrated, archived sensor data, and most public claims rest on clips whose acquisition parameters are unknown or unreleased .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-does-uap-sensor-data-actually-count/",
+   "text": "Civilian primers commonly sort UAP sensor evidence into radar, electro-optical, infrared and signals-intelligence categories, but the categories matter far less than whether each instrument's output has been tied back to physical units .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-does-uap-sensor-data-actually-count/",
+   "text": "The Galileo Project's observatory programme was explicitly designed around this problem, building an integrated software and instrumentation system for a calibrated, multimodal census of aerial phenomena rather than retrospective case files .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-does-uap-sensor-data-actually-count/",
+   "text": "Analysts who treat symbology as instrument data rather than as annotations routinely over-read their material .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-does-uap-sensor-data-actually-count/",
+   "text": "In commercial and regulatory settings the principle is well established: sensor records only count if you can demonstrate that nobody altered them, which means hashing files at acquisition, storing them write-once, logging every access, and recording every transformation with a version history .",
+   "modality": "inference",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-does-uap-sensor-data-actually-count/",
+   "text": "It said nothing about what the objects were, how far away they were, or how fast they were moving, because those questions require calibration data and range that the confirmation did not supply .",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-does-uap-sensor-data-actually-count/",
+   "text": "Some UAP-adjacent repositories are refreshingly explicit about their own limits — one open archive labels its holdings \"speculative material — verify independently\", a provenance warning that should be taken at face value .",
+   "modality": "speculation",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-does-uap-sensor-data-actually-count/",
+   "text": "A paper can be peer-reviewed and still overreach: a 2025 article in the Open Journal of Applied Sciences is titled \"Five New Observables of UAP: Empirical Evidence of Dark Operational Warp Propulsion Systems\" .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-does-uap-sensor-data-actually-count/",
+   "text": "The UAP Coalition has published proposals for standards of evidence and for data standardisation, aimed at making reports comparable and telling observers what to capture .",
+   "modality": "reported_fact",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-does-uap-sensor-data-actually-count/",
+   "text": "Instrumented, calibrated observatories that record multiple physical channels continuously, with known geometry and synchronised clocks, generate data whose properties are known in advance rather than reconstructed after the fact .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/when-does-uap-sensor-data-actually-count/",
+   "text": "That is a different kind of evidence from a case file, and it is why methodological reviews keep emphasising archiving and calibration over re-analysis of old clips .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  }
+ ]
+}

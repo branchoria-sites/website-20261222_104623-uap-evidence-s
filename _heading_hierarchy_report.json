@@ -1,0 +1,393 @@
+{
+  "site_id": "freecode-20261222-s1-uap-evidence-standards",
+  "status": "measured",
+  "pages_read": 4,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "UAP_evidence_standards_69fe96.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "What Actually Counts as Evidence in a UAP Report?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 724,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 869,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What a UAP claim must actually establish",
+            "position": 1785,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Sensors, provenance and the chain of custody",
+            "position": 6122,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Landmark cases and official inquiries: what the record supports",
+            "position": 8117,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Civilian databases, FOIA and archival records",
+            "position": 27135,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Reading an unresolved case without overclaiming",
+            "position": 33252,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 38202,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Vintage ALIEN ABDUCTION Wall Art, Cryptid Sexy Sci-fi Poster, UFO Sighting Decor",
+            "position": 44235,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Forest UFO Sighting – Atmospheric Night Encounter Poster",
+            "position": 49949,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO sighting Print Photo Art Poster | Urban eine fairey eelus 38 x 30 cm",
+            "position": 54682,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Classic UFO Sighting They're Here Desert Poster",
+            "position": 59876,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 64664,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 14,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "UAP_evidence_standards_69fe96_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "UAP Evidence Standards: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in UAP Evidence Standards",
+            "position": 44,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Nimitz, Gimbal and Go Fast: What Do Official Records Prove?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1054,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1199,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2153,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the 2020 release actually certified, and what it left open",
+            "position": 5316,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The Nimitz encounter: strong testimony, but a different video",
+            "position": 11276,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Gimbal and GoFast: authentic, and still unmeasured",
+            "position": 17749,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What AARO, NASA and later inquiries changed",
+            "position": 26046,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Reading the three cases as one evidence test",
+            "position": 30929,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 36126,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "VINTAGE UFO ABDUCTION ILLUSTRATION FRAMED CANVAS WALL ART PICTURE PRINT",
+            "position": 42130,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "VINTAGE UFO ABDUCTION ILLUSTRATION FRAMED WALL ART PICTURE POSTER PRINT",
+            "position": 48358,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Over Desert Highway Sci-Fi Abduction Poster Print Framed Canvas Wall Art",
+            "position": 54620,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Ufo Art Print (ufo at sundown)",
+            "position": 60749,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 65522,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "When Does UAP Sensor Data Actually Count as Evidence?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 818,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 3076,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 3221,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why calibration changes what a sensor shows",
+            "position": 4158,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Infrared: brightness is not temperature",
+            "position": 5604,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Radar: a track is not a target",
+            "position": 7297,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Range is the variable that decides everything",
+            "position": 8015,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Metadata: the part of the file that does the heavy lifting",
+            "position": 10443,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Chain of custody: from sensor to analyst without a gap",
+            "position": 12979,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Red flags in cropped or leaked footage",
+            "position": 17167,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How the landmark cases hold up under this test",
+            "position": 21113,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What would move a case up the ladder",
+            "position": 24914,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 31135,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "VINTAGE UFO ABDUCTION ILLUSTRATION FRAMED WALL ART PICTURE POSTER PRINT",
+            "position": 37165,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Over Desert Highway Sci-Fi Abduction Poster Print Framed Canvas Wall Art",
+            "position": 43433,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "VINTAGE UFO ABDUCTION ILLUSTRATION FRAMED CANVAS WALL ART PICTURE PRINT",
+            "position": 49656,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "I Want To Believe UFO Poster Giclée Fine Art Heavyweight Print",
+            "position": 55364,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 59208,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 19,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

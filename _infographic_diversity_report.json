@@ -1,0 +1,100 @@
+{
+  "generated_at_utc": "2026-12-22T10:51:07.910282Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 3,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "UAP_evidence_standards_69fe96_index",
+      "title": "UAP Evidence Standards: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "UAP_evidence_standards_69fe96",
+      "title": "What Actually Counts as Evidence in a UAP Report?",
+      "infographic_count": 3,
+      "templates": [
+        "fact_box_sidebar",
+        "versus",
+        "timeline_chain"
+      ],
+      "roles": [
+        "summary",
+        "comparison",
+        "chronology"
+      ],
+      "titles": [
+        "UAP Evidence Quality Ladder",
+        "Naval UAP Case Limits",
+        "Establishing Defensible UAP Claims"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+      "title": "Nimitz, Gimbal and Go Fast: What Do Official Records Prove?",
+      "infographic_count": 3,
+      "templates": [
+        "comparison_columns",
+        "cards_grid",
+        "timeline_history"
+      ],
+      "roles": [
+        "comparison",
+        "summary",
+        "chronology"
+      ],
+      "titles": [
+        "Navy UAP Video Evidence Gap",
+        "Nimitz Gimbal and Go Fast Analysis",
+        "AARO and NASA Data Requirements"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+      "title": "When Does UAP Sensor Data Actually Count as Evidence?",
+      "infographic_count": 3,
+      "templates": [
+        "process_chevrons",
+        "structure_anatomy",
+        "tug_of_war"
+      ],
+      "roles": [
+        "process",
+        "taxonomy",
+        "other"
+      ],
+      "titles": [
+        "Building Defensible UAP Evidence",
+        "UAP Sensor Category Distinctions",
+        "Authentication vs Identification Gap"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

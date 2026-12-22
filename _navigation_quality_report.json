@@ -1,0 +1,344 @@
+{
+  "generated_at_utc": "2026-12-22T10:51:07.932472Z",
+  "report_schema_version": 1,
+  "summary": {
+    "total_pages_with_permalink": 4,
+    "visible_pages": 4,
+    "hidden_pages": 0,
+    "hidden_topic_index_pages": 0,
+    "hidden_flagged_pages": 0,
+    "visible_pages_without_inbound_links": 0,
+    "visible_orphan_pages": 0,
+    "visible_pages_with_empty_branch_sections": 0,
+    "visible_pages_with_missing_parent_target": 0,
+    "branch_navigation_coverage_percent": 100.0,
+    "inline_internal_edge_count": 8,
+    "inline_internal_target_page_count": 3,
+    "visible_pages_gaining_inbound_from_inline_links": 0,
+    "visible_pages_without_inline_inbound_links": 1,
+    "visible_pages_with_inline_outbound_links": 4,
+    "visible_pages_without_inline_outbound_links": 0,
+    "average_inline_inbound_links_per_visible_page": 2.0,
+    "unresolved_inline_internal_target_count": 0,
+    "related_report_edge_count": 9,
+    "related_report_cross_root_edge_count": 0,
+    "related_report_target_page_count": 4,
+    "visible_pages_with_related_report_panel": 3,
+    "visible_pages_without_related_report_panel": 1,
+    "related_report_panel_coverage_percent": 75.0,
+    "average_related_report_links_per_visible_page": 2.25,
+    "unresolved_related_report_target_count": 0,
+    "sample_edge_count": 28
+  },
+  "samples": {
+    "visible_without_inbound_links": [],
+    "visible_orphan_pages": [],
+    "visible_empty_branch_sections": [],
+    "visible_missing_parent_target": [],
+    "visible_gaining_inbound_from_inline_links": [],
+    "visible_without_inline_inbound_links": [
+      {
+        "basename": "UAP_evidence_standards_69fe96_index",
+        "title": "All Topics",
+        "permalink": "/uap-evidence-standards/contents/"
+      }
+    ],
+    "visible_without_inline_outbound_links": [],
+    "visible_without_related_report_panel": [
+      {
+        "basename": "UAP_evidence_standards_69fe96_index",
+        "title": "All Topics",
+        "permalink": "/uap-evidence-standards/contents/"
+      }
+    ],
+    "top_inline_internal_targets": [
+      {
+        "basename": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "title": "Landmark Cases",
+        "permalink": "/landmark-cases/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "title": "Sensor Data",
+        "permalink": "/when-does-uap-sensor-data-actually-count/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "UAP_evidence_standards_69fe96",
+        "title": "What Actually Counts as Evidence in a UAP Report?",
+        "permalink": "/what-actually-counts-as-evidence/",
+        "inline_inbound_count": 2
+      }
+    ],
+    "top_related_report_targets": [
+      {
+        "basename": "UAP_evidence_standards_69fe96_index",
+        "title": "All Topics",
+        "permalink": "/uap-evidence-standards/contents/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "UAP_evidence_standards_69fe96",
+        "title": "What Actually Counts as Evidence in a UAP Report?",
+        "permalink": "/what-actually-counts-as-evidence/",
+        "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "title": "Landmark Cases",
+        "permalink": "/landmark-cases/",
+        "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "title": "Sensor Data",
+        "permalink": "/when-does-uap-sensor-data-actually-count/",
+        "related_panel_inbound_count": 2
+      }
+    ],
+    "unresolved_inline_internal_targets": [],
+    "unresolved_related_report_targets": [],
+    "edge_samples": [
+      {
+        "from": "UAP_evidence_standards_69fe96",
+        "to": "UAP_evidence_standards_69fe96_index",
+        "type": "child"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96",
+        "to": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "type": "child"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96",
+        "to": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "type": "child"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "to": "UAP_evidence_standards_69fe96",
+        "type": "parent"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "to": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "type": "sibling"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "to": "UAP_evidence_standards_69fe96",
+        "type": "ancestor"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "to": "UAP_evidence_standards_69fe96",
+        "type": "parent"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "to": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "type": "sibling"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "to": "UAP_evidence_standards_69fe96",
+        "type": "ancestor"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_index",
+        "to": "UAP_evidence_standards_69fe96",
+        "type": "parent"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_index",
+        "to": "UAP_evidence_standards_69fe96",
+        "type": "ancestor"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96",
+        "to": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96",
+        "to": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "to": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "to": "UAP_evidence_standards_69fe96",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "to": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_index",
+        "to": "UAP_evidence_standards_69fe96",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_index",
+        "to": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_index",
+        "to": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96",
+        "to": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "type": "related_report"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96",
+        "to": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "type": "related_report"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96",
+        "to": "UAP_evidence_standards_69fe96_index",
+        "type": "related_report"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "to": "UAP_evidence_standards_69fe96",
+        "type": "related_report"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "to": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "type": "related_report"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "to": "UAP_evidence_standards_69fe96_index",
+        "type": "related_report"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "to": "UAP_evidence_standards_69fe96",
+        "type": "related_report"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "to": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "type": "related_report"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "to": "UAP_evidence_standards_69fe96_index",
+        "type": "related_report"
+      }
+    ],
+    "inline_edge_samples": [
+      {
+        "from": "UAP_evidence_standards_69fe96",
+        "to": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96",
+        "to": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "to": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "to": "UAP_evidence_standards_69fe96",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "to": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_index",
+        "to": "UAP_evidence_standards_69fe96",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_index",
+        "to": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_index",
+        "to": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "type": "inline_internal"
+      }
+    ],
+    "related_report_edge_samples": [
+      {
+        "from": "UAP_evidence_standards_69fe96",
+        "to": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96",
+        "to": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96",
+        "to": "UAP_evidence_standards_69fe96_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "to": "UAP_evidence_standards_69fe96",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "to": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "to": "UAP_evidence_standards_69fe96_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "to": "UAP_evidence_standards_69fe96",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "to": "UAP_evidence_standards_69fe96_nimitz_gimbal_gofast_evidence_99fc9e",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UAP_evidence_standards_69fe96_uap_sensor_data_chain_of_custody_c882c9",
+        "to": "UAP_evidence_standards_69fe96_index",
+        "type": "related_report",
+        "cross_root": false
+      }
+    ]
+  },
+  "findings": []
+}

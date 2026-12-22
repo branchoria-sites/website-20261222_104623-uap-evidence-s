@@ -1,0 +1,54 @@
+{
+ "nodes": [
+  {
+   "id": "/what-actually-counts-as-evidence/",
+   "label": "What Actually Counts as Evidence in a UAP Report?",
+   "kind": "page",
+   "words": 1389
+  },
+  {
+   "id": "/landmark-cases/",
+   "label": "Nimitz, Gimbal and Go Fast: What Do Official Records Prove?",
+   "kind": "page",
+   "words": 1784
+  },
+  {
+   "id": "/when-does-uap-sensor-data-actually-count/",
+   "label": "When Does UAP Sensor Data Actually Count as Evidence?",
+   "kind": "page",
+   "words": 2430
+  }
+ ],
+ "edges": [
+  {
+   "source": "/what-actually-counts-as-evidence/",
+   "target": "/landmark-cases/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-actually-counts-as-evidence/",
+   "target": "/when-does-uap-sensor-data-actually-count/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/landmark-cases/",
+   "target": "/what-actually-counts-as-evidence/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/landmark-cases/",
+   "target": "/when-does-uap-sensor-data-actually-count/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/when-does-uap-sensor-data-actually-count/",
+   "target": "/landmark-cases/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/when-does-uap-sensor-data-actually-count/",
+   "target": "/what-actually-counts-as-evidence/",
+   "kind": "links_to"
+  }
+ ]
+}

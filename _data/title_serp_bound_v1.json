@@ -1,0 +1,12 @@
+{
+ "schema_version": 1,
+ "constraint": "TITLE_SERP_BOUND_V1",
+ "bound": 60,
+ "audited": 4,
+ "skipped": 0,
+ "skipped_page_ids": [],
+ "violations": 0,
+ "findings": [],
+ "grants_authority": false,
+ "enforced_findings": []
+}
